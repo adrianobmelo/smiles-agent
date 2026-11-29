@@ -1415,5 +1415,18 @@
     "publicado": "2026-11-27",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-11-29T15:42:18-03:00",
+    "milhas": 75000,
+    "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+    "publicado": "2026-11-28",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
