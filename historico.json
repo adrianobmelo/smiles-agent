@@ -1428,5 +1428,44 @@
     "publicado": "2026-11-28",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Somente hoje: Shopping Smiles oferece até 26 milhas por real gasto em diferentes parceiros",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-11-30T20:24:32-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/somente-hoje-shopping-smiles-oferece-ate-26-milhas-por-real-gasto-em-diferentes-parceiros/",
+    "publicado": "2026-11-30",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-11-30T20:24:32-03:00",
+    "milhas": 3500,
+    "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
+    "publicado": "2026-11-30",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Último dia para ganhar até 55 mil milhas bônus solicitando o cartão GOL Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "30/11/2026",
+    "data_coleta": "2026-11-30T20:24:32-03:00",
+    "milhas": 55000,
+    "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-55-mil-milhas-bonus-solicitando-o-cartao-gol-smiles/",
+    "publicado": "2026-11-30",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
