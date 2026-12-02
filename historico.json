@@ -1467,5 +1467,18 @@
     "publicado": "2026-11-30",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "5 sugestões de voos em Classe Executiva a partir de 70 mil milhas Smiles saindo do Sudeste",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-02T04:59:47-03:00",
+    "milhas": 70000,
+    "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste/",
+    "publicado": "2026-12-01",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
