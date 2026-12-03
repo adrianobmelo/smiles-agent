@@ -1480,5 +1480,31 @@
     "publicado": "2026-12-01",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles oferece até 375% de bônus na compra de milhas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-03T09:37:25-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/smiles-oferece-ate-375-bonus-compra-milhas/",
+    "publicado": "2026-12-02",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-03T09:37:25-03:00",
+    "milhas": 10000,
+    "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
+    "publicado": "2026-12-02",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
