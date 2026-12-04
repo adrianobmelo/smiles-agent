@@ -1506,5 +1506,44 @@
     "publicado": "2026-12-02",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "14 de dezembro",
+    "data_coleta": "2026-12-04T16:03:55-03:00",
+    "milhas": 45000,
+    "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+    "publicado": "2026-12-04",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-04T16:03:55-03:00",
+    "milhas": 36000,
+    "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-04",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-04T16:03:55-03:00",
+    "milhas": 23000,
+    "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-04",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
