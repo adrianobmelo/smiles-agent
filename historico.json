@@ -1545,5 +1545,18 @@
     "publicado": "2026-12-04",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-05T15:47:18-03:00",
+    "milhas": 6600,
+    "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
+    "publicado": "2026-12-05",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
