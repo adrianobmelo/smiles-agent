@@ -1558,5 +1558,44 @@
     "publicado": "2026-12-05",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "4 de janeiro",
+    "data_coleta": "2026-12-07T20:49:37-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/",
+    "publicado": "2026-12-07",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas – confira as datas!",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-07T20:49:37-03:00",
+    "milhas": 77000,
+    "link": "https://passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas/",
+    "publicado": "2026-12-07",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Transfira pontos Sicredi para a Smiles com até 70% de bônus",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "08/12/2026",
+    "data_coleta": "2026-12-07T20:49:37-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
+    "publicado": "2026-12-07",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
