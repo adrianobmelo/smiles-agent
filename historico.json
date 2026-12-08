@@ -1597,5 +1597,44 @@
     "publicado": "2026-12-07",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Emita trechos pela América do Sul com até 45 mil milhas Smiles ao abrir conta na Nomad",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "14 de dezembro",
+    "data_coleta": "2026-12-08T18:56:41-03:00",
+    "milhas": 45000,
+    "link": "https://passageirodeprimeira.com/emita-trechos-america-do-sul-ate-45-mil-milhas-smiles-abrir-conta-nomad/",
+    "publicado": "2026-12-08",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-08T18:56:41-03:00",
+    "milhas": 29000,
+    "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-08",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-08T18:56:41-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
+    "publicado": "2026-12-08",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
