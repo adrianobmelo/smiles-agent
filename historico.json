@@ -1636,5 +1636,57 @@
     "publicado": "2026-12-08",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "São Paulo para Toronto a partir de 74 mil milhas Smiles ou R$ 1.210 + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-09T21:54:40-03:00",
+    "milhas": 74000,
+    "link": "https://passageirodeprimeira.com/sao-paulo-para-toronto-a-partir-74-mil-milhas-smiles-r-1-210-taxas/",
+    "publicado": "2026-12-09",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Classe Executiva para Joanesburgo a partir de R$ 3.599 ou 220 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-09T21:54:40-03:00",
+    "milhas": 220000,
+    "link": "https://passageirodeprimeira.com/classe-executiva-para-joanesburgo-a-partir-de-r-3-599-ou-220-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-09",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-09T21:54:40-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
+    "publicado": "2026-12-09",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "10/12/2026",
+    "data_coleta": "2026-12-09T21:54:40-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
+    "publicado": "2026-12-09",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
