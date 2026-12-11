@@ -1688,5 +1688,44 @@
     "publicado": "2026-12-09",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-11T00:28:44-03:00",
+    "milhas": 6500,
+    "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
+    "publicado": "2026-12-10",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Baixou! Gere o milheiro Smiles a partir de R$ 15,47 transferindo pontos Livelo + dinheiro",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "11/12/2026",
+    "data_coleta": "2026-12-11T00:28:44-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/",
+    "publicado": "2026-12-10",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles anuncia novidades com foco nos clientes mais frequentes",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-11T00:28:44-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/smiles-novidades-foco-clientes-mais-frequentes/",
+    "publicado": "2026-12-10",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
