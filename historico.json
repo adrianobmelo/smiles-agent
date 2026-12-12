@@ -1727,5 +1727,31 @@
     "publicado": "2026-12-10",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-12T00:22:55-03:00",
+    "milhas": 63000,
+    "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-11",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "14 de dezembro",
+    "data_coleta": "2026-12-12T00:22:55-03:00",
+    "milhas": 45000,
+    "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
+    "publicado": "2026-12-11",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
