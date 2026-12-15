@@ -1766,5 +1766,44 @@
     "publicado": "2026-12-12",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "31 de dezembro",
+    "data_coleta": "2026-12-15T04:40:25-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
+    "publicado": "2026-12-14",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Só até hoje! Receba até 17 milhas por real gasto em diferentes parceiros do Shopping Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "14/12/2026",
+    "data_coleta": "2026-12-15T04:40:25-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/receba-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/",
+    "publicado": "2026-12-14",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Último dia! Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+    "rota": null,
+    "data_viagem": null,
+    "validade": "14/12/2026",
+    "data_coleta": "2026-12-15T04:40:25-03:00",
+    "milhas": 45000,
+    "link": "https://passageirodeprimeira.com/ultimo-dia-nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+    "publicado": "2026-12-14",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
