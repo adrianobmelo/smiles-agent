@@ -1857,5 +1857,18 @@
     "publicado": "2026-12-16",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Voe para Mendoza a partir de 44 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-18T13:14:53-03:00",
+    "milhas": 44000,
+    "link": "https://passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-17",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
