@@ -1870,5 +1870,18 @@
     "publicado": "2026-12-17",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-20T12:41:39-03:00",
+    "milhas": 5900,
+    "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+    "publicado": "2026-12-20",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
