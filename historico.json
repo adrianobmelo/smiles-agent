@@ -1883,5 +1883,18 @@
     "publicado": "2026-12-20",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-21T16:49:11-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+    "publicado": "2026-12-21",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
