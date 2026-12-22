@@ -1896,5 +1896,18 @@
     "publicado": "2026-12-21",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-22T14:33:23-03:00",
+    "milhas": 89000,
+    "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-21",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
   }
 ]
