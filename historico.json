@@ -1,32 +1,6 @@
 [
   {
     "tipo": "oficial",
-    "titulo": "Receba até 48 mil milhas Smiles ao abrir sua conta Nomad e realizar uma conversão",
-    "rota": null,
-    "data_viagem": null,
-    "validade": null,
-    "data_coleta": "2026-09-25T12:16:51-03:00",
-    "milhas": 48000,
-    "link": "https://passageirodeprimeira.com/receba-ate-48-mil-milhas-smiles-ao-abrir-sua-conta-nomad-e-realizar-uma-conversao/",
-    "publicado": "2026-09-24",
-    "motivo_alerta": "promoção divulgada",
-    "alerta_enviado": true
-  },
-  {
-    "tipo": "oficial",
-    "titulo": "Como acumular milhas de voos no LATAM Pass, Smiles, TAP Miles&Go e Azul Fidelidade",
-    "rota": null,
-    "data_viagem": null,
-    "validade": null,
-    "data_coleta": "2026-09-25T12:16:51-03:00",
-    "milhas": null,
-    "link": "https://passageirodeprimeira.com/como-acumular-milhas-voos-latam-pass-smiles-tap-milesgo-azul-fidelidade/",
-    "publicado": "2026-09-24",
-    "motivo_alerta": "promoção divulgada",
-    "alerta_enviado": true
-  },
-  {
-    "tipo": "oficial",
     "titulo": "Destino dos vinhos! Voe para Mendoza a partir de 41 mil milhas Smiles + taxas",
     "rota": null,
     "data_viagem": null,
@@ -1868,6 +1842,32 @@
     "milhas": 166000,
     "link": "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
     "publicado": "2026-12-23",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-25T14:14:42-03:00",
+    "milhas": 7000,
+    "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
+    "publicado": "2026-12-25",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-25T14:14:42-03:00",
+    "milhas": 71000,
+    "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+    "publicado": "2026-12-24",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
   }
