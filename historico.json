@@ -1,32 +1,6 @@
 [
   {
     "tipo": "oficial",
-    "titulo": "Shopping Smiles oferece até 13 milhas por real em lojas parceiras",
-    "rota": null,
-    "data_viagem": null,
-    "validade": "29/09/2026",
-    "data_coleta": "2026-09-28T15:10:17-03:00",
-    "milhas": null,
-    "link": "https://passageirodeprimeira.com/shopping-smiles-oferece-ate-13-milhas-por-real-em-lojas-parceiras/",
-    "publicado": "2026-09-28",
-    "motivo_alerta": "promoção divulgada",
-    "alerta_enviado": true
-  },
-  {
-    "tipo": "oficial",
-    "titulo": "Últimos dias! Banco do Brasil oferece cartão GOL Smiles com 1 ano de isenção de anuidade",
-    "rota": null,
-    "data_viagem": null,
-    "validade": null,
-    "data_coleta": "2026-09-28T15:10:17-03:00",
-    "milhas": null,
-    "link": "https://passageirodeprimeira.com/ultimos-dias-banco-do-brasil-oferece-cartao-gol-smiles-com-1-ano-de-isencao-de-anuidade/",
-    "publicado": "2026-09-28",
-    "motivo_alerta": "promoção divulgada",
-    "alerta_enviado": true
-  },
-  {
-    "tipo": "oficial",
     "titulo": "Oportunidade! Compre o iPhone 18 Pro e ganhe até 13 milhas Smiles por real gasto",
     "rota": null,
     "data_viagem": null,
@@ -1842,6 +1816,32 @@
     "milhas": 71000,
     "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
     "publicado": "2026-12-24",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Receba até 17 milhas por real gasto em diferentes parceiros do Shopping Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-28T17:49:32-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/receba-ate-17-milhas-por-real-gasto-em-diferentes-parceiros-do-shopping-smiles/",
+    "publicado": "2026-12-28",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-28T17:49:32-03:00",
+    "milhas": 63000,
+    "link": "https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-28",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
   }
