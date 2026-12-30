@@ -1,19 +1,6 @@
 [
   {
     "tipo": "oficial",
-    "titulo": "Oportunidade! Compre o iPhone 18 Pro e ganhe até 13 milhas Smiles por real gasto",
-    "rota": null,
-    "data_viagem": null,
-    "validade": "29/09/2026",
-    "data_coleta": "2026-09-30T13:25:02-03:00",
-    "milhas": null,
-    "link": "https://passageirodeprimeira.com/oportunidade-compre-o-iphone-18-pro-e-ganhe-ate-13-milhas-smiles-por-real-gasto/",
-    "publicado": "2026-09-29",
-    "motivo_alerta": "promoção divulgada",
-    "alerta_enviado": true
-  },
-  {
-    "tipo": "oficial",
     "titulo": "Muito barato! Trecho para Miami a partir de 50 mil milhas Smiles + taxas",
     "rota": null,
     "data_viagem": null,
@@ -1854,6 +1841,19 @@
     "data_coleta": "2026-12-29T15:01:32-03:00",
     "milhas": 30000,
     "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
+    "publicado": "2026-12-29",
+    "motivo_alerta": "promoção divulgada",
+    "alerta_enviado": true
+  },
+  {
+    "tipo": "oficial",
+    "titulo": "Smiles agora oferece milhas em compras na Magalu fora do Shopping Smiles",
+    "rota": null,
+    "data_viagem": null,
+    "validade": null,
+    "data_coleta": "2026-12-30T14:40:51-03:00",
+    "milhas": null,
+    "link": "https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/",
     "publicado": "2026-12-29",
     "motivo_alerta": "promoção divulgada",
     "alerta_enviado": true
